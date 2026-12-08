@@ -17,7 +17,7 @@
 
 | Progetto | Descrizione | Stack |
 |---|---|---|
-| [**BasilicataExpress**](https://github.com/lucadomenico1/BasilicataExpress) | Web app per consultare comuni e tratte di trasporto in Basilicata. | Java · Jakarta Servlet · SQL |
+| [**BasilicataExpress**](https://github.com/lucadomenico1/BasilicataExpress) | E-commerce per acquistare biglietti di bus, treni e navette in Basilicata. | Java · Jakarta Servlet · MySQL |
 | [**SafeSpend**](https://github.com/Pr1vat30/SafeSpend) | Progetto di team per la gestione della liquidità personale: stima quanto puoi spendere oggi senza mettere a rischio le spese in arrivo. | FastAPI · PostgreSQL · Next.js |
 
 ### 🛠️ Tecnologie
