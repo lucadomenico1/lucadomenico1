@@ -37,6 +37,6 @@
 
 ### 🌱 Adesso
 
-- Sto sviluppando **BasilicataExpress** e contribuendo a **SafeSpend** con il mio team
+- Contribuendo a **SafeSpend** con il mio team e sto sviluppando **BasilicataExpress** 
 - Sto approfondendo lo sviluppo backend con **Java/Jakarta EE**
 - Aperto a collaborazioni su progetti web e mobile: scrivimi!
